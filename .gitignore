@@ -1,0 +1,47 @@
+# ⭐ Carpetas de compilación
+bin/
+obj/
+
+# ⭐ Archivos de Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# ⭐ Archivos de Rider
+.idea/
+*.sln.iml
+
+# ⭐ Archivos de usuario
+*.suo
+*.user
+*.sln.docstates
+
+# ⭐ Resultados de build
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+[Ww][Ii][Nn]32/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+
+# ⭐ Visual Studio cache/options
+.vs/
+
+# ⭐ NuGet Packages
+*.nupkg
+**/packages/*
+!**/packages/build/
+
+# ⭐ Archivos de sistema
+.DS_Store
+Thumbs.db
